@@ -8,8 +8,8 @@
  * clone corefx
 3. build windows test
  * install prerequisites: [windows-instructions.md](https://github.com/dotnet/coreclr/blob/master/Documentation/building/windows-instructions.md)
-   * cmake https://cmake.org/download/
-   * python 2.7.x https://www.python.org/downloads/
+      * cmake https://cmake.org/download/
+      * python 2.7.x https://www.python.org/downloads/
  * build in `Developer Command Prompt`
   ```
   cd (to coreclr)
