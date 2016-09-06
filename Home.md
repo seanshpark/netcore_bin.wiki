@@ -1,6 +1,6 @@
 ### Status
 
-Working on this and not finished yet.
+I'm working on this and may not build correctly yet.
 
 ### Preparation
 
