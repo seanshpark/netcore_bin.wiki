@@ -1,3 +1,7 @@
+### Status
+
+Working on this and not finished yet.
+
 ### Preparation
 
 1. clone in linux
@@ -20,7 +24,7 @@
 
 Build CoreCLR, CoreFX
 
-### Building for ARM / RPi2(RPi3)
+### Building CoreCLR/CoreFX for ARM RPi2(RPi3)
 
 #### Set environments in .profile something like this.
 ```
