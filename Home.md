@@ -7,10 +7,13 @@
  * clone coreclr
  * clone corefx
 3. build windows test
-
-    ```
-    cd (to coreclr)
-    build -rebuild
-    ```
+ * install prerequisites: [windows-instructions.md](https://github.com/dotnet/coreclr/blob/master/Documentation/building/windows-instructions.md)
+   * cmake https://cmake.org/download/
+   * ...
+ * build in `Developer Command Prompt`
+  ```
+  cd (to coreclr)
+  build -rebuild
+  ```
 4. Zip it
  * zip output in `coreclr\bin\tests\Windows_NT.x64.Debug` folder as `Windows_NT.x64.Debug.zip`
