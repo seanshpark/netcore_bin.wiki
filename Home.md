@@ -32,12 +32,12 @@
 #### Set environments in .profile something like this.
 ```
 export NETCORE=$HOME/.../netcore
-export NETCORE_ROOTFS_DIR=$HOME/.../arm-rootfs-wily
+export NETCORE_ROOTFS_DIR=$HOME/.../arm-rootfs-xenial
 export NETCORE_LLVM_38=$HOME/.../bin/llvm-3.8
 ```
 where...
 * `NETCORE` is home of netcore_bin, coreclr, corefx
-* `NETCORE_ROOTFS_DIR` is RootFS if ARM Ubuntu wily 
+* `NETCORE_ROOTFS_DIR` is RootFS if ARM Ubuntu xenial
     * how to get this? https://github.com/seanshpark/help/wiki/dotnet
 * `NETCORE_LLVM_38` is LLVM-3.8.1 build for ARMv7l
     * how to get this? https://github.com/seanshpark/help/wiki/LLDB
