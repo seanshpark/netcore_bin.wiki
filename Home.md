@@ -70,7 +70,7 @@ BASE_PATH=$NETCORE \
 
 * open https://www.microsoft.com/net/core#windows page and 
    * install `Visual Studio 2015 Update 3`
-   * install `.NET Core 1.0.0 - VS 2015 Tooling Preview 2`
+   * install `.NET Core 1.0.1 - VS 2015 Tooling Preview 2`
 * run VS2015
 * create new `Console Application(.NET Core)` project
 * do some coding. this is my test code:
