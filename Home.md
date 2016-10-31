@@ -27,7 +27,7 @@
 ### Building CoreCLR/CoreFX for ARM RPi2(RPi3)
 
 * Build host: Ubuntu 16.04 x86-64
-* Build target: Ubuntu 15.10 Armv7l Raspberry Pi 2
+* Build target: Ubuntu 16.04 Armv7l RaspberryPi2
 
 #### Set environments in .profile something like this.
 ```
